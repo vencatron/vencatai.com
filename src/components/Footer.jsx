@@ -18,7 +18,7 @@ export default function Footer() {
             <p className="text-slate-500 text-sm text-center md:text-left">
               AI-powered solutions for modern businesses.
             </p>
-            <a href="https://www.vencat.com/" className="text-sm text-cyan-300 underline hover:text-white">AI and business automation consulting at Venture Catalyst</</a>
+            <a href="https://www.vencat.com/" className="text-sm text-cyan-300 underline hover:text-white">AI and business automation consulting at Venture Catalyst</a>
           </div>
 
           {/* Social links */}
